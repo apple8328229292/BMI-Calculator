@@ -1,0 +1,113 @@
+/* Animated gradient background */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  color: #ffffff;
+
+  /* Gradient background */
+  background: linear-gradient(270deg, #0f0c29, #302b63, #24243e, #0f0c29);
+  background-size: 800% 800%;
+  animation: gradientShift 20s ease infinite;
+}
+
+/* Title styling */
+h1 {
+  font-size: 40px;
+  color: #00fff7;
+  text-shadow: 0 0 10px #00fff7, 0 0 20px #00fff7;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Pulse animation for the form */
+@keyframes pulseForm {
+  0% { box-shadow: 0 0 20px #ffcc00, 0 0 40px #ffcc00 inset; transform: scale(1); }
+  50% { box-shadow: 0 0 30px #ffcc00, 0 0 50px #ffcc00 inset; transform: scale(1.02); }
+  100% { box-shadow: 0 0 20px #ffcc00, 0 0 40px #ffcc00 inset; transform: scale(1); }
+}
+
+/* Form container */
+form {
+  background: rgba(0,0,0,0.6);
+  padding: 40px 50px;
+  border-radius: 20px;
+  border: 2px solid #ffcc00;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+  animation: pulseForm 3s infinite;
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+  font-size: 18px;
+  color: #00fff7;
+  text-shadow: 0 0 5px #00fff7;
+}
+
+/* Inputs */
+input[type="text"] {
+  width: 220px;
+  padding: 10px;
+  border: 2px solid #00fff7;
+  border-radius: 10px;
+  background: rgba(0,0,0,0.5);
+  color: #ffffff;
+  text-align: center;
+  font-size: 16px;
+  box-shadow: 0 0 10px #00fff7 inset;
+  transition: 0.3s;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  box-shadow: 0 0 15px #00fff7, 0 0 20px #00fff7 inset;
+  border-color: #00fff7;
+}
+
+/* Glow animation for submit button */
+@keyframes glowButton {
+  0%, 100% { box-shadow: 0 0 20px #ffcc00, 0 0 40px #ff9900 inset; }
+  50% { box-shadow: 0 0 30px #ffcc00, 0 0 60px #ff9900 inset; }
+}
+
+/* Submit button */
+#calculateBtn {
+  background: linear-gradient(45deg, #ffcc00, #ff9900);
+  color: #1e1e2f;
+  font-weight: bold;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 0 0 20px #ffcc00, 0 0 40px #ff9900 inset;
+  transition: 0.3s;
+  animation: glowButton 2s infinite;
+}
+
+input[type="submit"]:hover {
+  background: linear-gradient(45deg, #ff9900, #ffcc00);
+  box-shadow: 0 0 40px #ffcc00, 0 0 60px #ff9900 inset;
+}
+
+/* Paragraph */
+p {
+  margin-top: 20px;
+  color: #cccccc;
+  text-align: center;
+}
